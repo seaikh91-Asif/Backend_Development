@@ -48,3 +48,5 @@ res.status(201).json({
     }
 })
 }
+
+// that is the auth controller file details.. 
