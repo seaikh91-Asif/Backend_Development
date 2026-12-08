@@ -21,4 +21,4 @@ const userShema = new mongoose.Schema({
 
 const userModel = mongoose.model("users", userShema)
 
-export default userModel; 
+export default userModel; // user model added
