@@ -1,8 +1,8 @@
 import app from "./src/app.js"
 import connectDB from "./src/db/db.js"
 
-connectDB(); 
+connectDB();
 
 app.listen(3000, () => {
-    console.log("Server is running on Post 3000"); 
-}) 
+    console.log("Server is running on Port 3000");
+})
